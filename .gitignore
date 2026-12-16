@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+backend/.env
+mobile/.env
+
+# Mobile / Node
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+
+# Local media / test outputs
+*.mp4
+*.mp3
+*.wav
+*.m4a
+tmp/
+out/
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
